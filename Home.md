@@ -26,7 +26,8 @@ Welcome to my zeroMSE repository where I save many interesting data science proj
 
 **Deep Learning:**
 >Projects completed for Deep Learning specialization certification from Deeplearng.AI. All code and reports are shown as Jupiter Notebook
->Topics include
+>
+>Topics include:
 > * image recognition 
 > * sequence model
 > * structuring machine learning project
