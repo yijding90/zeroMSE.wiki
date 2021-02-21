@@ -1,4 +1,4 @@
-Welcome to my zeroMSE repository where I save many interesting data science projects! Below is the list of projects
+Welcome to my zeroMSE repository where I save many interesting data science projects! Below is the list of projects. Please find the content under `code` tab. 
 ***
 **Telematics Trips Pairing:**
 
